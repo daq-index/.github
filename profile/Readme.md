@@ -4,7 +4,7 @@
 
 🌐 **Website:** [https://daqindex.com](https://daqindex.com)  
 📧 **Contact:** help@daqindex.com  
-💼 **LinkedIn:** [DAQ Index on LinkedIn](https://linkedin.com)
+💼 **LinkedIn:** https://www.linkedin.com/company/daq-index
 
 ---
 
